@@ -43,5 +43,5 @@ mkdir ../installation
 ```
 ### READY Configure
 Edit the environment variables required after installation:
-1. In the $HOME/workspace/fdam/scripts/setup.fdam file edit: SR_503_RELEASE_DIR(Note: Required only for synthesis).
-2. In the $HOME/workspace/fdam/scripts/setup.eda file edit: VCS_HOME, QUARTUS_HOME, SNPSLMD_LICENSE_FILE and LM_LICENSE_FILE.
+1. In the $HOME/workspace/ready/fdam/scripts/setup.fdam file edit: SR_503_RELEASE_DIR(Note: Required only for synthesis).
+2. In the $HOME/workspace/reay/fdam/scripts/setup.eda file edit: VCS_HOME, QUARTUS_HOME, SNPSLMD_LICENSE_FILE and LM_LICENSE_FILE.
