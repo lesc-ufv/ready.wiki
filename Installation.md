@@ -37,7 +37,7 @@ git clone https://github.com/ComputerArchitectureUFV/ready.git --recursive
 ### READY Installation
 
 ```
-cd $HOME/workspace/fdam/scripts
+cd $HOME/workspace/ready/scripts
 mkdir ../installation
 ./install.sh --prefix=../installation
 ```
