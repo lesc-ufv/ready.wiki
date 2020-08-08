@@ -31,7 +31,7 @@ Clone the READY repository with all dependencies
 ```
 mkdir $HOME/workspace
 cd $HOME/workspace
-git clone https://github.com/ComputerArchitectureUFV/ready.git --recursive
+git clone https://github.com/lesc-ufv/ready.git --recursive
 ```
 
 ### READY Installation
